@@ -10,3 +10,4 @@
 ![Parte 4](https://raw.githubusercontent.com/danielmena25/JAVA-PYTHON-2019/master/Java%20instalacion%204.PNG)
 # Instalación de Python
 ![Python](https://raw.githubusercontent.com/danielmena25/JAVA-PYTHON-2019/master/ruqvPUf.jpg)
+## Instalación Parte 1
