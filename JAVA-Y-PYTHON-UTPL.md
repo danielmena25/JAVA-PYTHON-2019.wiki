@@ -16,3 +16,4 @@
 ![Parte 2](https://raw.githubusercontent.com/danielmena25/JAVA-PYTHON-2019/master/Python%20instalacion%202.PNG)
 ## Instalación Parte 3
 ![Parte 3](https://raw.githubusercontent.com/danielmena25/JAVA-PYTHON-2019/master/Python%20instalacion%203.PNG)
+### Licenciado: René Elizalde
